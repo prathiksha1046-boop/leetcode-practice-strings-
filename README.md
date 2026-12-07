@@ -33,9 +33,18 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0002-add-two-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0035-search-insert-position) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
