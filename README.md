@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0035-search-insert-position) |
+| [0414-third-maximum-number](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0414-third-maximum-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -47,4 +48,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0002-add-two-numbers) |
+## Sorting
+|  |
+| ------- |
+| [0414-third-maximum-number](https://github.com/prathiksha1046-boop/leetcode-practice-strings-/tree/master/0414-third-maximum-number) |
 <!---LeetCode Topics End-->
